@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew Haven Café</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="logo">☕Brew Heaven</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#" id="open-reserve" class="reserve-btn">Reserve a Table</a>
+    <div class="menu-toggle">☰</div>
+  </nav>
+
+  <section id="home">
+    <h1>Welcome to Brew Heaven</h1>
+    <p>Where every cup tells a story.</p>
+  </section>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <p>Handcrafted coffees and fresh bakes every day.</p>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>Peek into our warm and cozy space.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Brewing joy since 2015 with passion and local flavors.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Come visit or drop a message — we’d love to hear from you!</p>
+  </section>
+
+  <div id="popup-overlay" class="popup-overlay">
+    <div class="popup">
+      <span id="close-popup" class="close-btn">&times;</span>
+      <h2>Reserve a Table</h2>
+      <form id="reserve-form" class="reserve-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your Name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required />
+
+        <label for="date">Date</label>
+        <input type="date" id="date" required />
+
+        <label for="time">Time</label>
+        <input type="time" id="time" required />
+
+        <label for="guests">Guests</label>
+        <input type="number" id="guests" min="1" max="10" required />
+
+        <button type="submit" class="cta">Book Now</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="thankyou-popup" class="thankyou-popup">
+    <div class="thankyou-box">
+      <h2>Thank You!</h2>
+      <p>Your table has been reserved successfully.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
